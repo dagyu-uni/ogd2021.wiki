@@ -1,0 +1,1 @@
+If the game requires the creation of a world, describe here in detail all its aspects: overview, key locations, travel, mapping, scale, physical objects, weather conditions, day & night, time, physics, society/culture, etc.

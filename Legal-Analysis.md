@@ -1,0 +1,1 @@
+Copyrights, trademarks, licensing agreements, etc.

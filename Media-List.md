@@ -1,0 +1,1 @@
+List of all the media that need to be created: interface assets, environments, characters, animation, music and sound effects.
