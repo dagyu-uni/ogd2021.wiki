@@ -9,7 +9,7 @@ Describe how the game plays and which the user experience is (2 pags max) in ter
 The game is set in a fantasy medieval castle, which represents the king's dwelling, and features a realistic graphic.
 
 The multiplayer is conceived for three players only, so that each match requires this exact amount of players in order to begin.  
-Before starting a new match, each player has to join a room (or create a new one, if there are no rooms available) using an username and, eventually, a room name (for private rooms only). Once inside a room, they have to choose the role they want to play (if available) and one of the maps offered (which represent different areas of the castle) where they want to compete in.
+Before starting a new match, each player has to join a room or create a new one, if there are no rooms available. Once inside a room, they have to choose the role they want to play and the map where they want to compete in.
 
 Once the match begins, two major events will occur simoultaneosly: the players are split into two teams (the first represented by the king, and the second one composed by the two wizards) and a countdown starts.  
 According to the role they chose, each player has a specific goal, can interact with different elements of the environment and can perform different actions.
