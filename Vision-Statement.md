@@ -11,5 +11,5 @@ The game is set in a fantasy medieval castle, which represents the king's dwelli
 The multiplayer is conceived for three players only, so that each match requires this exact amount of players in order to begin. Before starting a new match, each player must connect to the game server and then join a room (or create a new one, if there are no rooms available) using an username and, eventually, a room name (for private rooms only). Once inside a room, they have to choose the role they want to play (if available) and one of the maps offered where they want to compete in, which represent different areas of the castle.
 
 Once the match begins, two major events will occur simoultaneosly:
-- a countdown of 15 minutes starts;
-- the players are split into two teams: the first one composed only by the king, and the second one which comprises the two wizards. 
+- the players are split into two teams: the first represented by the king, and the second one composed by the two wizards;
+- a countdown of 15 minutes starts.
