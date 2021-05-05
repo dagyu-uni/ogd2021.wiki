@@ -5,3 +5,11 @@ _Be a wizard and steal the magical artifacts from the King or play as the King h
 
 ## Gameplay Synopsis
 Describe how the game plays and which the user experience is (2 pags max) in terms of: uniqueness, functioning and core mechanics, setting, look and feel.
+
+The game is set in a fantasy medieval castle, which represents the king's dwelling, and features a realistic graphic.
+
+The multiplayer is conceived for three players only, so that each match requires this exact amount of players in order to begin. Before starting a new match, each player must connect to the game server and then join a room (or create a new one, if there are no rooms available) using an username and, eventually, a room name (for private rooms only). Once inside a room, they have to choose the role they want to play (if available) and one of the maps offered where they want to compete in, which represent different areas of the castle.
+
+Once the match begins, two major events will occur simoultaneosly:
+- a countdown of 15 minutes starts;
+- the players are split into two teams: the first one composed only by the king, and the second one which comprises the two wizards. 
