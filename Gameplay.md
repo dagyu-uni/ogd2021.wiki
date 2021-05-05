@@ -3,6 +3,8 @@ Description of the core gameplay.
 
 ## Gameplay description
 Detailed description of how the game functions.
+The multiplayer is conceived for three players only, so that each match requires this exact amount of players in order to begin.  
+Before starting a new match, each player has to join a room (or create a new one, if there are no rooms available) using an username and, eventually, a room name (for private rooms only). Once inside a room, they have to choose the role they want to play (if available) and one of the maps offered (which represent different areas of the castle) where they want to compete in.
 
 ## Controls
 Map out in detail the game procedures and control.
