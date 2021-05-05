@@ -4,8 +4,6 @@ The game is a 3D multiplayer first person puzzle game, which takes inspiration f
 _Be a wizard and steal the magical artifacts from the King or play as the King himself and protect them to keep your power._
 
 ## Gameplay Synopsis
-Describe how the game plays and which the user experience is (2 pags max) in terms of: uniqueness, functioning and core mechanics, setting, look and feel.
-
 The game is set in a fantasy medieval castle, which represents the king's dwelling, and features a realistic graphic.
 
 The multiplayer is conceived for three players only, so that each match requires this exact amount of players in order to begin.  
