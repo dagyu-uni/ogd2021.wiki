@@ -2,6 +2,7 @@
 
 ### Game Design Document
 
+1. [Design History](https://github.com/dagyu-uni/ogd2021/wiki/Design-History)
 1. [Vision Statement](https://github.com/dagyu-uni/ogd2021/wiki/Vision-Statement)
 1. [Audience, Platform and Marketing](https://github.com/dagyu-uni/ogd2021/wiki/Audience,-Platform-and-Marketing)
 1. [Legal Analysis](https://github.com/dagyu-uni/ogd2021/wiki/Legal-Analysis)
