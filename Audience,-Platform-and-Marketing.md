@@ -1,3 +1,10 @@
+Schema
+
+1) Partire dalla piattaforma e usare come motivazione l'hardcore gamer. Fornire dati se possibile.
+2) Descrivere la target audience dal punto di vista demografico: età, sesso ed area geografica anche in relazione al punto 1. Fornire dati.
+3) Descrivere la target audience dal punto di vista psicografico: classificazione di Bartle. Distribuzione stimata: 40% ahiever, 30% killer, 20% socializer, 10% explorer.
+4) Descrivere i restanti punti.
+
 ## Target Audience
 Describe the demographic you are targeting (age, geographic location, player type, etc.).
 
