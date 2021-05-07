@@ -6,11 +6,11 @@ Schema
 4) Creare i profili di potenziali giocatori.
 5) Descrivere i restanti punti.
 
-## Target Audience
-Describe the demographic you are targeting (age, geographic location, player type, etc.).
-
 ## Platform
 Describe on which platforms your game runs and why you choose them.
+
+## Target Audience
+Describe the demographic you are targeting (age, geographic location, player type, etc.).
 
 ## System requirements
 What is required to play the game, justifying your choices.	
