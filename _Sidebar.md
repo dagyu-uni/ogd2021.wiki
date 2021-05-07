@@ -11,3 +11,4 @@
 1. [Story](https://github.com/dagyu-uni/ogd2021/wiki/Story)
 1. [The Game World](https://github.com/dagyu-uni/ogd2021/wiki/The-Game-World)
 1. [Media List](https://github.com/dagyu-uni/ogd2021/wiki/Media-List)
+1. [Idea List](https://github.com/dagyu-uni/ogd2021/wiki/Idea-List)
