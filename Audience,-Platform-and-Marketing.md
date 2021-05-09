@@ -21,7 +21,7 @@ Describe the demographic you are targeting (age, geographic location, player typ
 
 2. Giovane architetto appassionato perlopiù di videogiochi strategici. Possiede un portatile di fascia alta, scelta dettata in primis da motivi di lavoro. Tuttavia, grazie a questa motivazione, non ha alcun problema a poter accedere a qualsiasi gioco per PC, anche quelli più recenti e performance-demanding.
 
-3. Studentessa di lingue orientali, trasferitasi in Giappone per motivi di studio. Appassionata di cinema e serie tv, è molto interessata agli elementi narrativi ed allo storytelling, caratteristica che si riflette anche sulla scelta dei videogiochi. Al tempo stesso, [è anche competitiva, sottolineo aspetto hardcore - oppure usa i giochi anche come modo per sentirsi ed incontrarsi con le sue amiche di scuola, in un contesto più rilassato e che stimoli la creatività, tipo Minecraft].
+3. Studentessa di lingue orientali, trasferitasi in Giappone per motivi di studio. Appassionata di cinema e serie tv, è molto interessata agli elementi narrativi ed allo storytelling, caratteristica che si riflette anche sulla scelta dei videogiochi. Al tempo stesso, [è anche competitiva, sottolineo aspetto hardcore - oppure usa i giochi anche come modo per sentirsi ed incontrarsi con le sue amiche di scuola, in un contesto più rilassato e che stimoli la creatività, tipo Minecraft (e quindi sto sul casual)].
 
 ## System requirements
 What is required to play the game, justifying your choices.	
