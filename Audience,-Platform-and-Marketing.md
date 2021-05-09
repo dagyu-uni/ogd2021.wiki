@@ -11,6 +11,12 @@ Describe on which platforms your game runs and why you choose them.
 
 ![Platform Developing](https://drive.google.com/uc?export=view&id=1lytUrJzxW4_PIJ1ntSb0c509Vk3xi226)
 
+A statement.footnote:[Clarification about this statement.]
+
+A bold statement!footnote:disclaimer[Opinions are my own.]
+
+Another bold statement.footnote:disclaimer[]
+
 ## Target Audience
 Describe the demographic you are targeting (age, geographic location, player type, etc.).
 
