@@ -9,7 +9,7 @@ Schema
 ## Platform
 Describe on which platforms your game runs and why you choose them.
 
-![](https://drive.google.com/file/d/1lytUrJzxW4_PIJ1ntSb0c509Vk3xi226/view?usp=sharing)
+
 
 ## Target Audience
 Describe the demographic you are targeting (age, geographic location, player type, etc.).
