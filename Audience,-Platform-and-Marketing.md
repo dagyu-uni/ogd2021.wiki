@@ -9,7 +9,7 @@ Schema
 ## Platform
 Describe on which platforms your game runs and why you choose them.
 
-<figure style="display: inline-block">
+<figure>
   <img src="https://drive.google.com/uc?export=view&id=1lytUrJzxW4_PIJ1ntSb0c509Vk3xi226" alt="Platform Developing">
   <figcaption style="text-align: left">Platform developing stuff - Source:https://www.wepc.com/news/video-game-statistics/</figcaption>
 </figure>
