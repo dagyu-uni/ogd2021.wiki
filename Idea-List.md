@@ -32,6 +32,7 @@ Vinci una partita in meno di 8 minuti
 
 ## Shop
 Skins
+Accessories
 
 ## Game title
 Golden prison/jail
