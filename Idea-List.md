@@ -30,7 +30,7 @@ Cattura due maghi in meno di 5 minuti
 Come squadra, ruba due artefatti in meno di 3 minuti  
 Vinci una partita in meno di 8 minuti
 
-## In-game shop
+## Shop
 Skins
 
 ## Game title
