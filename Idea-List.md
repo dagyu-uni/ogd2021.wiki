@@ -36,4 +36,4 @@ Accessories
 Bundles
 
 ## Game title
-Golden prison/jail
+Golden Prison (o Jail)
