@@ -36,7 +36,7 @@ La valuta utilizzata per comprare oggetti può essere ottenuta in 2 modi differe
 Oggetti acquistabili  
 Skins  
 Accessories  
-Emotes
+Emotes  
 Bundles
 
 ## Game title
