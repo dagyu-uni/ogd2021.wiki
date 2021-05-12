@@ -31,11 +31,12 @@ Come squadra, ruba due artefatti in meno di 3 minuti
 Vinci una partita in meno di 8 minuti
 
 ## Shop
-La valuta utilizzata per comprare oggetti può essere ottenuta in 2 modi differenti: tramite micro-transazioni o completando sfide giornaliere (direi 3), in modo da incentivare il login giornaliero.  
+La valuta utilizzata per comprare oggetti può essere ottenuta in 2 modi differenti: tramite micro-transazioni o completando sfide giornaliere (direi 3), in modo da incentivare il login giornaliero. Tuttavia, il fatto che il gioco sia in prima persona rende il tutto un po' inutile.
 
 Oggetti acquistabili  
 Skins  
 Accessories  
+Emotes
 Bundles
 
 ## Game title
