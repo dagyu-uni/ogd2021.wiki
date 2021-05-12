@@ -31,8 +31,9 @@ Come squadra, ruba due artefatti in meno di 3 minuti
 Vinci una partita in meno di 8 minuti
 
 ## Shop
-Skins
-Accessories
+Skins  
+Accessories  
+Bundles
 
 ## Game title
 Golden prison/jail
