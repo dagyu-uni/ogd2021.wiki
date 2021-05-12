@@ -33,7 +33,7 @@ Vinci una partita in meno di 8 minuti
 ## Shop
 La valuta utilizzata per comprare oggetti può essere ottenuta in 2 modi differenti: tramite micro-transazioni o completando sfide giornaliere (direi 3), in modo da incentivare il login giornaliero.  
 
-Oggetti acquistabili
+Oggetti acquistabili  
 Skins  
 Accessories  
 Bundles
