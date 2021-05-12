@@ -30,10 +30,11 @@ Cattura due maghi in meno di 5 minuti
 Come squadra, ruba due artefatti in meno di 3 minuti  
 Vinci una partita in meno di 8 minuti
 
-## Shop
-La valuta utilizzata per comprare oggetti può essere ottenuta in 2 modi differenti: tramite micro-transazioni o completando sfide giornaliere (direi 3), in modo da incentivare il login giornaliero. Tuttavia, il fatto che il gioco sia in prima persona rende il tutto un po' inutile.
+## In-game shop
+La valuta utilizzata per comprare oggetti può essere ottenuta in 2 modi differenti: tramite micro-transazioni o completando sfide giornaliere (direi 3), in modo da incentivare il login giornaliero.
+Tramite una schermata di selezione dei personaggi, accedendo ad uno di essi è possibile personalizzarne l'aspetto tramite l'acquisto di oggetti vari.
 
-Oggetti acquistabili  
+Oggetti acquistabili in-game 
 Skins  
 Accessories  
 Emotes  
