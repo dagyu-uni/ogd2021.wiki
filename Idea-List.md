@@ -34,7 +34,7 @@ Vinci una partita in meno di 8 minuti
 La valuta utilizzata per comprare oggetti può essere ottenuta in 2 modi differenti: tramite micro-transazioni o completando sfide giornaliere (direi 3), in modo da incentivare il login giornaliero.  
 Tramite una schermata di selezione dei personaggi, accedendo ad uno di essi è possibile personalizzarne l'aspetto tramite l'acquisto di oggetti vari.
 
-Oggetti acquistabili in-game 
+Oggetti acquistabili in-game  
 Skins  
 Accessories  
 Emotes  
