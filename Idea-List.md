@@ -29,3 +29,9 @@ Come mago, vinci una partita senza essere catturato
 Cattura due maghi in meno di 5 minuti  
 Come squadra, ruba due artefatti in meno di 3 minuti  
 Vinci una partita in meno di 8 minuti
+
+## In-game shop
+Skins
+
+## Game title
+Golden prison/jail
