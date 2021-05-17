@@ -10,13 +10,13 @@ Ad ogni punteggio si ottiene un grado diverso.
 Punteggio globale:  
 0 - Novice  
 1000 - Apprentice  
-2000 - Evoker
-5000 - Conjurer
-10000 - Magician
-20000 - Sorcerer
-40000 - Warlock
-60000 - Master
-80000 - Grand Master
+2000 - Evoker  
+5000 - Conjurer  
+10000 - Magician  
+20000 - Sorcerer  
+40000 - Warlock  
+60000 - Master  
+80000 - Grand Master  
 100000 - Chief Master
 
 Punteggio in-game:
