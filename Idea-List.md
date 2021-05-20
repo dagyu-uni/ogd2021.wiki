@@ -69,10 +69,11 @@ I maghi hanno tre skills innate:
 1) Cancella i suoni emessi nel muoversi (passi, voce, ecc.) e non lasci impronte per tot secondi.
 2) Diventa invisibile (quasi totalmente) per tot secondi. Non rimuove suoni, impronte o altre forme di localizzazione se non quella visiva.
 3) Rune casting, vedi sezione "Chiave".
+
 Il re non ha skills innate, ma le acquisisce tutte in partita (modificabile qualora fosse troppo debole inizialmente):
-1) Lancia una magia che colloca un occhio sulla prima superficie colpita. L'occhio permette al re di vedere tutto ciò che vede lui dalla sua prospettiva (contemporaneamente alla sua normale visione). Dura tot secondi.
-2) Lancia un potere di fronte a se che gli permette di vedere le sagome dei maghi entro un certo range, per tot secondi. I maghi devono essere nel suo frustum visivo quando usa il potere affinchè diventino effettivamente visibili.
-3) Permette di trasformarsi in un oggetto di scena, camuffandosi nell'ambiente al fine di catturare con maggiore facilità i maghi.
+1. Lancia una magia che colloca un occhio sulla prima superficie colpita. L'occhio permette al re di vedere tutto ciò che vede lui dalla sua prospettiva (contemporaneamente alla sua normale visione). Dura tot secondi.
+2. Lancia un potere di fronte a se che gli permette di vedere le sagome dei maghi entro un certo range, per tot secondi. I maghi devono essere nel suo frustum visivo quando usa il potere affinchè diventino effettivamente visibili.
+3. Permette di trasformarsi in un oggetto di scena, camuffandosi nell'ambiente al fine di catturare con maggiore facilità i maghi.
 
 -Nota: Sia i maghi che il re hanno anche due abilità passive innate: i maghi lasciano impronte e il re è in grado di visualizzarle.
 
