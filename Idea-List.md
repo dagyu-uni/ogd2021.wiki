@@ -1,10 +1,6 @@
 ## Game title
 Golden Prison (o Jail)
 
-## Regole
-- Quando un mago viene catturato la prima volta, può liberarsi da solo o essere liberato dal compagno, la seconda può essere solo liberato dal compagno, la terza non può essere più liberato. A prescindere da quante volte sia stato catturato, il mago può usare l'abilità di fuga dell'artefatto per evadere; in questo caso, però, non può più raccogliere l'artefatto.
-- Relativamente allo scassinamento di porte e simili, aggiungere un livello di difficoltà nella forma di un numero variabili di serrature da scassinare. In questo caso, il grimaldello si romperebbe solo dopo due tentavi falliti, dando al giocatore un tentativo "gratis".
-
 ## Power-ups
 Abilità passive sbloccate nel momento in cui si acquisisce un tesoro:
 1) Guadagni la possibilità di utilizzare le leve per aprire le porte ad esse associate, ma diventi visibile al re (anche attraverso muri e piani) entro una certa distanza.
